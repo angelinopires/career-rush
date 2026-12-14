@@ -1,5 +1,9 @@
 # <p align="center">Career Rush</p>
 
+> **Historical project (2019 to 2020).** Career Rush was an initiative to help people get into tech, with study paths, English practice and open source work. It is no longer active. Some references below, such as the mention of Gamers Club referrals, were true at the time and are kept for history.
+>
+> **In English:** a 2019-2020 community initiative, in Portuguese, to help people start a tech career.
+
 ## 📝 Índice
 
 - [🏃‍♀️ O que é Career Rush?](#careerrush)
